@@ -121,7 +121,7 @@ button{font:inherit;color:inherit}
   max-width:660px;max-height:100%;overflow-y:auto;text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px;
 }
 .kotten-ram{width:96px;height:104px}
-.kotten-ram svg{width:100%;height:100%}
+.kotten-ram svg, .kotten-ram img{width:100%;height:100%}
 .start h1{margin:0;font-size:clamp(30px,4vw,44px);letter-spacing:-.5px}
 .ingress{margin:0;font-size:19px;line-height:1.45;color:#4a4237}
 .spela-knapp{
@@ -151,3 +151,6 @@ button{font:inherit;color:inherit}
   #spela{padding-top:0;gap:10px}
   .stegkort{min-height:66px;font-size:18px;padding:12px 16px}
 }
+
+/* åk 7–9: no Kotten figure */
+#kottenniva,#kottenslut,#kottenstart{display:none !important}

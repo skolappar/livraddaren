@@ -65,34 +65,8 @@
 
   /* ---------------- Kotten ---------------- */
   function kotten(uttryck) {
-    const mun = {
-      glad: '<path d="M46 66 q14 12 28 0" stroke="#3b2f22" stroke-width="4" fill="none" stroke-linecap="round"/>',
-      tanker: '<path d="M48 68 q13 5 24 0" stroke="#3b2f22" stroke-width="4" fill="none" stroke-linecap="round"/>',
-      hejar: '<path d="M45 64 q15 16 30 0" stroke="#3b2f22" stroke-width="4" fill="none" stroke-linecap="round"/>',
-      firar: '<path d="M45 63 q15 18 30 0 z" fill="#c0563b" stroke="#3b2f22" stroke-width="2.5"/>',
-      lyssnar: '<ellipse cx="60" cy="67" rx="6" ry="7" fill="#3b2f22"/>'
-    }[uttryck] || "";
-    const ögon = uttryck === "tanker"
-      ? '<circle cx="49" cy="52" r="4.5" fill="#3b2f22"/><circle cx="71" cy="52" r="4.5" fill="#3b2f22"/><path d="M44 43 q5-4 10 0" stroke="#3b2f22" stroke-width="2.5" fill="none"/><path d="M66 43 q5-4 10 0" stroke="#3b2f22" stroke-width="2.5" fill="none"/>'
-      : '<circle cx="49" cy="52" r="5.5" fill="#3b2f22"/><circle cx="71" cy="52" r="5.5" fill="#3b2f22"/><circle cx="50.5" cy="50" r="1.8" fill="#fff"/><circle cx="72.5" cy="50" r="1.8" fill="#fff"/>';
-    const armar = (uttryck === "hejar" || uttryck === "firar")
-      ? '<path d="M30 70 q-14 -8 -18 -22" stroke="#6b4a2f" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M90 70 q14 -8 18 -22" stroke="#6b4a2f" stroke-width="6" fill="none" stroke-linecap="round"/>'
-      : '<path d="M32 78 q-12 6 -14 16" stroke="#6b4a2f" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M88 78 q12 6 14 16" stroke="#6b4a2f" stroke-width="6" fill="none" stroke-linecap="round"/>';
-    const stjarnor = uttryck === "firar"
-      ? '<path d="M20 26 l3 7 7 1 -5 5 1 7 -6-3 -6 3 1-7 -5-5 7-1z" fill="#e8b53a"/><path d="M100 20 l3 7 7 1 -5 5 1 7 -6-3 -6 3 1-7 -5-5 7-1z" fill="#e8b53a"/>'
-      : "";
-    return `<svg viewBox="0 0 120 130" role="img" aria-label="Kotten">${stjarnor}
-      ${armar}
-      <ellipse cx="60" cy="86" rx="30" ry="34" fill="#8a5a34"/>
-      <ellipse cx="60" cy="86" rx="30" ry="34" fill="none" stroke="#6b4a2f" stroke-width="3"/>
-      <path d="M34 74 q12 6 24 2 M36 88 q12 6 24 2 M38 102 q10 5 22 2 M62 76 q12 4 24-2 M64 90 q12 4 24-2 M66 104 q10 3 20 0" stroke="#6b4a2f" stroke-width="3" fill="none" stroke-linecap="round"/>
-      <ellipse cx="60" cy="56" rx="26" ry="22" fill="#f0d3ae"/>
-      <path d="M34 50 q-8 -14 6 -20 q-2 10 6 14" fill="#8a5a34"/>
-      <path d="M86 50 q8 -14 -6 -20 q2 10 -6 14" fill="#8a5a34"/>
-      ${ögon}${mun}
-      <circle cx="38" cy="62" r="4" fill="#e79a86" opacity=".55"/>
-      <circle cx="82" cy="62" r="4" fill="#e79a86" opacity=".55"/>
-    </svg>`;
+    /* Åk 7–9: no Kotten figure (skolappar's guide); only the site's home button in the corner. */
+    return '';
   }
 
   /* ---------------- spel ---------------- */
